@@ -1,0 +1,1 @@
+Welcome to the mailcore2 wiki!
