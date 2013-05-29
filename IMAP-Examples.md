@@ -36,7 +36,7 @@ In this sample, we retrieved and printed a list of email headers from an IMAP se
 You can update the flags for a message in MailCore 2 like so:
 
 ```objc
-        BOOL deleted = blockEnvelope.flags & MCOMessageFlagDeleted;
+        BOOL deleted = NEW_FLAGS & MCOMessageFlagDeleted;
         
         MCOIMAPOperation *op = [session storeFlagsOperationWithFolder:@"INBOX"
                                                                  uids:[MCOIndexSet indexSetWithIndex:MESSAGE_UID]
