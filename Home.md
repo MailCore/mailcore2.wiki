@@ -1,5 +1,7 @@
 Welcome to the MailCore2 wiki!
 
+## Examples
+
 For examples of MailCore 2 usage, please check out:
 
 * [IMAP Examples](https://github.com/MailCore/mailcore2/wiki/IMAP-Examples)
