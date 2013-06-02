@@ -8,7 +8,6 @@ smtpSession.hostname = @"smtp.gmail.com";
 smtpSession.port = 465;
 smtpSession.username = USERNAME;
 smtpSession.password = PASSWORD;
-smtpSession.authType = (MCOAuthTypeSASLPlain | MCOAuthTypeSASLLogin);
 smtpSession.connectionType = MCOConnectionTypeTLS;
 
 MCOMessageBuilder * builder = [[MCOMessageBuilder alloc] init];
