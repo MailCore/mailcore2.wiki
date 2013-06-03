@@ -18,7 +18,7 @@ Although you likely will not need to, you can customize rendering HTML from a MC
 }
 
 - (NSString *) MCOAbstractMessage:(MCOAbstractMessage *)msg templateForMainHeader:(MCOMessageHeader *)header {
-    return @"<div style=\"background-color:#eee\">\
+    return @"<div style=\\"background-color:#eee\\">\
     <div><b>From:</b> {{FROM}}</div>\
     <div><b>To:</b> {{TO}}</div>\
     </div>";
