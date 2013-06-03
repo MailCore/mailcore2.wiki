@@ -14,7 +14,7 @@ Although you likely will not need to, you can customize rendering HTML from a MC
 
 ```objc
 - (NSString *)renderedHTMLWithParsedMessage:(MCOMessageParser *)parser {
-    return [messageParser htmlRenderingWithDelegate:self];
+    return [parser htmlRenderingWithDelegate:self];
 }
 
 - (NSString *) MCOAbstractMessage:(MCOAbstractMessage *)msg templateForMainHeader:(MCOMessageHeader *)header {
