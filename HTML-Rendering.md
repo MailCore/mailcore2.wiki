@@ -8,7 +8,7 @@ The system as it is renders HTML in a generic format that should suit most purpo
 NSString *msgHTMLBody = [messageParser htmlRenderingWithDelegate:nil];
 ```
 
-## Customizing Rendering ##
+## Appendix: Customizing Rendering ##
 
 Although you likely will not need to, you can customize rendering HTML from a MCOAbstractMessage subclass (MCOMessageParser, MCOIMAPMessage, MCOMessageBuilder), by implementing the `MCOHTMLRendererDelegate` protocol.  For each body part or attachment, you provide a delegate method that is able to provide a template, and the data to fit in that template.  For example, here is one method pair for the main header:
 
