@@ -19,12 +19,24 @@ If you'd like to see what's changed between MailCore and MailCore2, please check
 
 If you're looking for some riveting, jaw-dropping reading about the structure/history of emails, please see:
 
-* [RFC821](http://tools.ietf.org/html/rfc821)
+### Message Format:
 * [RFC822](http://tools.ietf.org/html/rfc822)
 * [RFC2822](http://tools.ietf.org/html/rfc2822)
 * [RFC5322](http://tools.ietf.org/html/rfc5322)
+
+### MIME Format:
 * [RFC2045](http://tools.ietf.org/html/rfc2045)
 * [RFC2046](http://tools.ietf.org/html/rfc2046)
 * [RFC2047](http://tools.ietf.org/html/rfc2047)
 * [RFC2048](http://tools.ietf.org/html/rfc2048)
 * [RFC2049](http://tools.ietf.org/html/rfc2049)
+
+### IMAP:
+* [RFC3501](http://tools.ietf.org/html/rfc3501)
+
+### POP:
+* [RFC1725](http://tools.ietf.org/html/rfc1725)
+
+### SMTP:
+* [RFC821](http://tools.ietf.org/html/rfc821)
+* [RFC2821](http://tools.ietf.org/html/rfc2821)
