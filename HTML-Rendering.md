@@ -17,7 +17,7 @@ Although you likely will not need to, you can customize rendering HTML from a MC
     return [parser htmlRenderingWithDelegate:self];
 }
 
-- (NSString *) MCOAbstractMessage:(MCOAbstractMessage *)msg templateForMainHeader:(MCOMessageHeader *)header {
+- (NSString *)MCOAbstractMessage:(MCOAbstractMessage *)msg templateForMainHeader:(MCOMessageHeader *)header {
     return @"<div style=\\"background-color:#eee\\">\
     <div><b>From:</b> {{FROM}}</div>\
     <div><b>To:</b> {{TO}}</div>\
