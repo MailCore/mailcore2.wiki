@@ -18,9 +18,10 @@ All pull requests should be implemented on a branch of a fork of MailCore2 that 
 git remote add upstream https://github.com/MailCore/mailcore2.git
 ```
 
-After that, it is recommended that you run the following command every so often to guarantee that you have the latest version:
+After that, it is recommended that you run the following commands every so often to guarantee that you have the latest version (Hub aliases these commands to `git pu`):
 
+```git
+git fetch origin -v
+git fetch upstream -v
+git merge upstream/master
 ```
-git pull --rebase
-```
-
