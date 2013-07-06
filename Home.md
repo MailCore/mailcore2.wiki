@@ -23,7 +23,7 @@ If you'd like to see what's changed between MailCore and MailCore2, please check
 
 ## FAQ
 
-Here's the common answers to questions related to MailCore 2: [FAQ]
+Here's the common answers to questions related to MailCore 2: [FAQ](https://github.com/MailCore/mailcore2/wiki/FAQ)
 
 ## Background Reading
 
