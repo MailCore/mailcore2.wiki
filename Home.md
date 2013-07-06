@@ -21,6 +21,10 @@ If you'd like to see what's changed between MailCore and MailCore2, please check
 
 * [Changes From The Original MailCore](https://github.com/MailCore/mailcore2/wiki/Changes-From-The-Original-MailCore)
 
+## FAQ
+
+Here's the common answers to questions related to MailCore 2: [FAQ]
+
 ## Background Reading
 
 If you're looking for some riveting, jaw-dropping reading about the structure/history of emails, please see:
