@@ -50,3 +50,7 @@ If you're looking for some riveting, jaw-dropping reading about the structure/hi
 ## SMTP:
 * [RFC821](http://tools.ietf.org/html/rfc821)
 * [RFC2821](http://tools.ietf.org/html/rfc2821)
+
+## Implementing OAuth 2.0
+
+[OAuth 2.0 Guide](https://github.com/MailCore/mailcore2/wiki/OAuth20)
