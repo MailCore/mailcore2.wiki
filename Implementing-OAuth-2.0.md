@@ -1,7 +1,9 @@
 To gather a deeper understanding of the OAuth2 authentication process, refer to: `https://developers.google.com/gmail/xoauth2_protocol`
 
 For a quick start you may follow this brief set of steps:
+
 1. Set up a profile for your app in the Google API Console: `https://code.google.com/apis/console`
+
 2. With your recently obtained `client_id` and `secret` 
 load the following URL (everything goes ina single line):
 ```
@@ -10,9 +12,12 @@ https://accounts.google.com/o/oauth2/auth?client_id=[YOUR_CLIENT_ID]&
           response_type=code&scope=https%3A%2F%2Fmail.google.com%2F%20email&
           &access_type=offline
 ```
+
 3. The user most follow instructions to authorize application access to Gmail.
+
 4. After the user hits the "Accept" button it will be redirected to another page
 where the access token will be issued.
+
 5. Now from the app we need and authorization token, to get one we issue a POST request
 the following URL: `https://accounts.google.com/o/oauth2/token` using these parameters:
 * `client_id`: This is the client id we got from step 1
@@ -20,6 +25,7 @@ the following URL: `https://accounts.google.com/o/oauth2/token` using these para
 * `code`: This is the code we received in step 4
 * `redirect_uri`: This is a redirect URI where the access token will be sent, for non-web applications this is usually `urn:ietf:wg:oauth:2.0:oob` (as we got from step 1)
 * `grant_type`: Always use the authorization_code parameter to retrieve an access and refresh tokens
+
 6. After step 5 completes we receive a JSON object similar to:
 ```
 {
