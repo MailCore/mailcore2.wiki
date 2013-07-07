@@ -20,11 +20,11 @@ where the access token will be issued.
 
 5. Now from the app we need and authorization token, to get one we issue a POST request
 the following URL: `https://accounts.google.com/o/oauth2/token` using these parameters:
-* `client_id`: This is the client id we got from step 1
-* `client_secret`: Client secret as we got it from step 1
-* `code`: This is the code we received in step 4
-* `redirect_uri`: This is a redirect URI where the access token will be sent, for non-web applications this is usually `urn:ietf:wg:oauth:2.0:oob` (as we got from step 1)
-* `grant_type`: Always use the authorization_code parameter to retrieve an access and refresh tokens
+ * `client_id`: This is the client id we got from step 1
+ * `client_secret`: Client secret as we got it from step 1
+ * `code`: This is the code we received in step 4
+ * `redirect_uri`: This is a redirect URI where the access token will be sent, for non-web applications this is usually  `urn:ietf:wg:oauth:2.0:oob` (as we got from step 1)
+ * `grant_type`: Always use the authorization_code parameter to retrieve an access and refresh tokens
 
 6. After step 5 completes we receive a JSON object similar to:
 ```
