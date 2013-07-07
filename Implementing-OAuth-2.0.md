@@ -1,11 +1,11 @@
-To gather a deeper understanding of the OAuth2 authentication process, refer to: `https://developers.google.com/gmail/xoauth2_protocol`
+To gather a deeper understanding of the OAuth2 authentication process, refer to: [Gmail XOAUTH2 API](https://developers.google.com/gmail/xoauth2_protocol)
 
 For a quick start you may follow this brief set of steps:
 
-1. Set up a profile for your app in the Google API Console: `https://code.google.com/apis/console`
+1. Set up a profile for your app in the [Google API Console](https://code.google.com/apis/console)
 
 2. With your recently obtained `client_id` and `secret` 
-load the following URL (everything goes ina single line):
+load the following URL (everything goes in a single line):
 ```
 https://accounts.google.com/o/oauth2/auth?client_id=[YOUR_CLIENT_ID]&
           redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&
