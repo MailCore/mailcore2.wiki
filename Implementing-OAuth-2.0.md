@@ -1,3 +1,7 @@
+## Easy Option: Using GTMOAuth2
+
+## Implement manually
+
 To gather a deeper understanding of the OAuth2 authentication process, refer to: [Gmail XOAUTH2 API](https://developers.google.com/gmail/xoauth2_protocol)
 
 For a quick start you may follow this brief set of steps:
@@ -44,4 +48,17 @@ this will return the following JSON output:
     "email": "email@example.com",
     "verified_email": true
 }
+```
+
+7. Use the "email field of the UserInfo request and "access_token" of the token request and call the following APIs:
+```
+MCOIMAPSession * imapSession = [[MCOIMAPSession alloc] init];
+[imapSession setAuthType:MCOAuthTypeXOAuth2];
+[imapSession setOAuth2Token:accessToken];
+[imapSession setUsername:email];
+
+MCOSMTPSession * smtpSession = [[MCOIMAPSession alloc] init];
+[smtpSession setAuthType:MCOAuthTypeXOAuth2];
+[smtpSession setOAuth2Token:accessToken];
+[smtpSession setUsername:email];
 ```
