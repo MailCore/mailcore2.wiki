@@ -131,3 +131,6 @@ MCOSMTPSession * smtpSession = [[MCOIMAPSession alloc] init];
 [smtpSession setOAuth2Token:accessToken];
 [smtpSession setUsername:email];
 ```
+
+## Examples
+Mac and iOS examples implements OAuth 2.0 access.
