@@ -126,7 +126,7 @@ MCOIMAPSession * imapSession = [[MCOIMAPSession alloc] init];
 [imapSession setOAuth2Token:accessToken];
 [imapSession setUsername:email];
 
-MCOSMTPSession * smtpSession = [[MCOIMAPSession alloc] init];
+MCOSMTPSession * smtpSession = [[MCOSMTPSession alloc] init];
 [smtpSession setAuthType:MCOAuthTypeXOAuth2];
 [smtpSession setOAuth2Token:accessToken];
 [smtpSession setUsername:email];
