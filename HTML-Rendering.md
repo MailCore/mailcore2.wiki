@@ -2,20 +2,20 @@
 
 The three subclasses of MCOAbstractMessage (MCOIMAPMessage, MCOMessageParser, MCOMessageBuilder) each have html rendering APIs.  HTML rendering of emails is actually a pretty complex operation.  Emails come in many shapes and forms, and writing a single rendering engine for every application is difficult, and ultimately constricts you as the user.  Instead, MailCore 2 uses HTML rendering delegates that you can use to compose a single html body out of a (potentially) complicated body structure.
 
-The system as it is renders HTML in a generic format that should suit most purposes.  You can get a rendered HTML version of the email to display to the user with one of the message classes with (example uses MCOMessageParser, though the other two children of MCOAbstractMessage work similarly):
+The system as it is renders HTML in a generic format that should suit most purposes.  You can get a rendered HTML version of the email to display to the user with one of the message classes with (example uses MCOMessageParser, though the other two children of MCOAbstractMessage work similarly).
 
-First you will need to download the message content for a MCOIMAPMessage it looks like this:
+You will need to download the message content for a MCOIMAPMessage it looks like this:
 
 ```objc
-    MCOIMAPSession *session; // get your session here
+MCOIMAPSession *session; // get your session here
     
-    MCOIMAPFetchContentOperation *opeation = [session fetchMessageByUIDOperationWithFolder:folder uid:message.uid];
+MCOIMAPFetchContentOperation *opeation = [session fetchMessageByUIDOperationWithFolder:folder uid:message.uid];
     
-    [opeation start:^(NSError *error, NSData *data) {
-        MCOMessageParser *messageParser = [[MCOMessageParser alloc] initWithData:data];
+[opeation start:^(NSError *error, NSData *data) {
+    MCOMessageParser *messageParser = [[MCOMessageParser alloc] initWithData:data];
 
-        NSString *msgHTMLBody = [messageParser htmlRenderingWithDelegate:nil];
-    }];
+    NSString *msgHTMLBody = [messageParser htmlRenderingWithDelegate:nil];
+}];
 ```
 
 ## Appendix: Customizing Rendering ##
