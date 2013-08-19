@@ -4,8 +4,18 @@ The three subclasses of MCOAbstractMessage (MCOIMAPMessage, MCOMessageParser, MC
 
 The system as it is renders HTML in a generic format that should suit most purposes.  You can get a rendered HTML version of the email to display to the user with one of the message classes with (example uses MCOMessageParser, though the other two children of MCOAbstractMessage work similarly):
 
+First you will need to download the message content for a MCOIMAPMessage it looks like this:
+
 ```objc
-NSString *msgHTMLBody = [messageParser htmlRenderingWithDelegate:nil];
+    MCOIMAPSession *session; // get your session here
+    
+    MCOIMAPFetchContentOperation *opeation = [session fetchMessageByUIDOperationWithFolder:folder uid:message.uid];
+    
+    [opeation start:^(NSError *error, NSData *data) {
+        MCOMessageParser *messageParser = [[MCOMessageParser alloc] initWithData:data];
+
+        NSString *msgHTMLBody = [messageParser htmlRenderingWithDelegate:nil];
+    }];
 ```
 
 ## Appendix: Customizing Rendering ##
