@@ -68,4 +68,6 @@ MailCore did not provide a way to hand over an email and automatically receive c
 }
 ```
 
+New providers can even be created with a JSON file following our [formatting rules](https://github.com/MailCore/mailcore2/wiki/Providers-Syntax) and using either `MailProvidersManager::registerProviders()` or `[MCOMailProvidersManager registerProvidersWithFilename:]`.
+
 <sub>*Note that while providers do give you a list of services and a list of folders by default, that does not excuse you from fetching a list of folders or validating those services yourself.</sub>
