@@ -9,9 +9,9 @@ You will need to download the message content for a MCOIMAPMessage it looks like
 ```objc
 MCOIMAPSession *session; // get your session here
     
-MCOIMAPFetchContentOperation *opeation = [session fetchMessageByUIDOperationWithFolder:folder uid:message.uid];
+MCOIMAPFetchContentOperation *operation = [session fetchMessageByUIDOperationWithFolder:folder uid:message.uid];
     
-[opeation start:^(NSError *error, NSData *data) {
+[operation start:^(NSError *error, NSData *data) {
     MCOMessageParser *messageParser = [[MCOMessageParser alloc] initWithData:data];
 
     NSString *msgHTMLBody = [messageParser htmlRenderingWithDelegate:nil];
