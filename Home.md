@@ -11,7 +11,7 @@ For examples of MailCore 2 usage, please check out:
 
 ## Implementing OAuth 2.0
 
-[OAuth 2.0 Guide](https://github.com/MailCore/mailcore2/wiki/OAuth20)
+[OAuth 2.0 Guide](https://github.com/MailCore/mailcore2/wiki/Implementing-OAuth-2.0)
 
 ## Contributing
 
