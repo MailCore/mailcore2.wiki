@@ -1,3 +1,5 @@
 - http://theletterapp.com/
 - http://www.squareonemail.com/
 - http://heedapp.com/
+- http://spatch.co/
+- http://www.dispatchapp.net/
