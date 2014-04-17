@@ -1,2 +1,2 @@
-http://theletterapp.com/
-http://www.squareonemail.com/
+- http://theletterapp.com/
+- http://www.squareonemail.com/
