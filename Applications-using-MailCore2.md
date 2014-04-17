@@ -1,2 +1,3 @@
 - http://theletterapp.com/
 - http://www.squareonemail.com/
+- http://heedapp.com/
