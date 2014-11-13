@@ -18,7 +18,7 @@ MCOIMAPFetchContentOperation *operation = [session fetchMessageByUIDOperationWit
 }];
 ```
 
-## Appendix: Customizing Rendering ##
+## Appendix A: Customizing Rendering ##
 
 Although you likely will not need to, you can customize rendering HTML from a MCOAbstractMessage subclass (MCOMessageParser, MCOIMAPMessage, MCOMessageBuilder), by implementing the `MCOHTMLRendererDelegate` protocol.  For each body part or attachment, you provide a delegate method that is able to provide a template, and the data to fit in that template.  For example, here is one method pair for the main header:
 
@@ -56,4 +56,8 @@ Although you likely will not need to, you can customize rendering HTML from a MC
 }
 ```
 
-As you can see, we use [ctemplates](https://code.google.com/p/ctemplate/) in order to format and insert the data we want to display in different parts of the message.  
+As you can see, we use [ctemplates](https://code.google.com/p/ctemplate/) in order to format and insert the data we want to display in different parts of the message.
+
+## Appendix B: Embedding images in the HTML content ##
+
+[Embedding images in the HTML](https://github.com/MailCore/mailcore2/wiki/Embedding-images-in-HTML-rendered-message)
