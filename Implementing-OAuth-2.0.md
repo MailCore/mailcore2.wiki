@@ -69,6 +69,20 @@ finishedRefreshWithFetcher:(GTMHTTPFetcher *)fetcher
 }
 ```
 
+On **iOS** substitute ```GTMOAuth2WindowController``` for ```GTMOAuth2ViewControllerTouch```. You will also need to initialize ```GTMOAuth2ViewControllerTouch``` slightly differently:
+
+```
+[[GTMOAuth2ViewControllerTouch alloc] initWithScope:@"https://mail.google.com/"
+                                           clientID:CLIENT_ID
+                                       clientSecret:CLIENT_SECRET
+                                   keychainItemName:KEYCHAIN_NAME
+                                           delegate:self
+                                    finishedSelector:@selector(windowController:finishedWithAuth:error:)];
+
+```
+
+Finally, on iOS you need to dismiss  ```GTMOAuth2ViewControllerTouch``` in your finished selector.
+
 ## Implement manually
 
 To gather a deeper understanding of the OAuth2 authentication process, refer to: [Gmail XOAUTH2 API](https://developers.google.com/gmail/xoauth2_protocol)
