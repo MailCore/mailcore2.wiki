@@ -14,7 +14,7 @@ Make sure to comply with the license.
 
 **Here's an example of how to use it**
 
-```
+```objc
 - (void) startOAuth2
 {
     GTMOAuth2Authentication * auth = [GTMOAuth2WindowController authForGoogleFromKeychainForName:KEYCHAIN_ITEM_NAME
@@ -71,7 +71,7 @@ finishedRefreshWithFetcher:(GTMHTTPFetcher *)fetcher
 
 On **iOS** substitute ```GTMOAuth2WindowController``` for ```GTMOAuth2ViewControllerTouch```. You will also need to initialize ```GTMOAuth2ViewControllerTouch``` slightly differently:
 
-```
+```objc
 [[GTMOAuth2ViewControllerTouch alloc] initWithScope:@"https://mail.google.com/"
                                            clientID:CLIENT_ID
                                        clientSecret:CLIENT_SECRET
@@ -114,7 +114,7 @@ the following URL: `https://accounts.google.com/o/oauth2/token` using these para
  * `grant_type`: Always use the authorization_code parameter to retrieve an access and refresh tokens
 
 6. After step 5 completes we receive a JSON object similar to:
-```
+```json
 {
     "access_token":"1/fFAGRNJru1FTz70BzhT3Zg",
     "refresh_token":"1/fFAGRNJrufoiWEGIWEFJFJF",
@@ -125,7 +125,7 @@ the following URL: `https://accounts.google.com/o/oauth2/token` using these para
 The above output gives us the access_token, now we need to also retrieve the user's e-mail, 
 to do that we need to perform an HTTP GET request to Google's UserInfo API using this URL: `https://www.googleapis.com/oauth2/v1/userinfo?access_token=[YOUR_ACCESS_TOKEN]`
 this will return the following JSON output:
-```
+```json
 {
     "id": "00000000000002222220000000",
     "email": "email@example.com",
@@ -134,7 +134,7 @@ this will return the following JSON output:
 ```
 
 7. Use the "email field of the UserInfo request and "access_token" of the token request and call the following APIs:
-```
+```objc
 MCOIMAPSession * imapSession = [[MCOIMAPSession alloc] init];
 [imapSession setAuthType:MCOAuthTypeXOAuth2];
 [imapSession setOAuth2Token:accessToken];
