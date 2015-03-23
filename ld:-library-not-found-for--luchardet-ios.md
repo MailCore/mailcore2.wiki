@@ -1,0 +1,1 @@
+ld: library not found for -luchardet-ios
