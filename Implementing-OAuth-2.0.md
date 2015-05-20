@@ -61,6 +61,9 @@ finishedRefreshWithFetcher:(GTMHTTPFetcher *)fetcher
     [imapSession setAuthType:MCOAuthTypeXOAuth2];
     [imapSession setOAuth2Token:accessToken];
     [imapSession setUsername:email];
+    // Use a different hostname if you oauth authenticate against a different provider
+    [imapSession setHostname:@"imap.gmail.com"];
+    [imapSession setPort:993];
 
     MCOSMTPSession * smtpSession = [[MCOSMTPSession alloc] init];
     [smtpSession setAuthType:MCOAuthTypeXOAuth2];
