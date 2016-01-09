@@ -49,7 +49,7 @@ All providers files begin with a top-level dictionary of the names of the provid
 
 ## Servers
 
-An object that accepts only two keys to arrays `imap` and `smtp`.  Server objects consist of three fields `port` - the port to connect on, `hostname` - the address of the host server, and either `ssl` or `starttls` to indicate the security protocol used on the server.
+An object that accepts only these keys to arrays: `imap`, `pop` and `smtp`.  Server objects consist of three fields `port` - the port to connect on, `hostname` - the address of the host server, and either `ssl` or `starttls` to indicate the security protocol used on the server.
 
 Hostnames also support additional flexibility through the use of a `{domain}` placeholder literal.  When one is encountered, MailCore will attempt to replace it with the domain of the provided email address.  For example:
 
