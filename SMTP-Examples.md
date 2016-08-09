@@ -42,6 +42,8 @@ MCOSMTPSendOperation *sendOperation = [smtpSession sendOperationWithData:rfc822D
         NSLog(@"%@ Successfully sent email!", USERNAME);
     }
 }];
+
+// optionally: [[NSRunLoop currentRunLoop] run]; // if you're running in a command line tool.
 ```
 
 So as you can see, we compose the message, then put our callback code inside of the `start` block.
