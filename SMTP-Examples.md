@@ -43,7 +43,7 @@ MCOSMTPSendOperation *sendOperation = [smtpSession sendOperationWithData:rfc822D
     }
 }];
 
- // if you're running in a command line tool.
+// if you're running in a command line tool.
 // [[NSRunLoop currentRunLoop] run];
 ```
 
