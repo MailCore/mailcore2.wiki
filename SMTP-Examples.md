@@ -43,7 +43,8 @@ MCOSMTPSendOperation *sendOperation = [smtpSession sendOperationWithData:rfc822D
     }
 }];
 
-// optionally: [[NSRunLoop currentRunLoop] run]; // if you're running in a command line tool.
+ // if you're running in a command line tool.
+// [[NSRunLoop currentRunLoop] run];
 ```
 
 So as you can see, we compose the message, then put our callback code inside of the `start` block.
