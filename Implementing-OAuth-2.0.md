@@ -1,10 +1,13 @@
 ## NEW/UPDATED Easy Option: Using [GTMAppAuth](https://github.com/google/GTMAppAuth)
 
-** Google deprecated GTMOAuth2, so you shouldn't add it to projects. Here are the high-levels steps:
+**Google deprecated GTMOAuth2, so you shouldn't add it to projects.**
+ 
+Here are the high-levels steps:
+
 1. Integrate GTMAppAuth into your project using Google's instructions (ie. cocoapod)
 2. Create a Google API app for your app if you don't already have one: https://console.developers.google.com/apis/credentials
 3. Create a credential set for your Google API App: you need an "OAuth 2.0 client ID" type credential
-4. Update your code as below
+4. Update your code as below, including Info.plist change to add the URL type
 
 In AppDelegate.m:
 ```objc
@@ -243,7 +246,7 @@ Finally, here's the code to use the token, when you are using MailCore to send e
 
 ## OLD/DEPRECATED Easy Option: Using GTMOAuth2
 
-**Add [GTMOAuth2](https://code.google.com/p/gtm-oauth2/) to your project.***
+**Add [GTMOAuth2](https://code.google.com/p/gtm-oauth2/) to your project.**
 
 Only the following files are required:
  - GTMHTTPFetcher.[hm]
