@@ -1,8 +1,8 @@
-- http://theletterapp.com/
-- http://www.squareonemail.com/
-- http://heedapp.com/
 - http://spatch.co/
 - http://www.dispatchapp.net/
+- http://kryptomailapp.com
 - http://www.tunabellysoftware.com/tgpro/
 - http://www.mtbrain.de/crm-direct/
-- http://kryptomailapp.com
+- http://theletterapp.com/ (Not found)
+- http://www.squareonemail.com/ (Not found)
+- http://heedapp.com/ (Not found)
