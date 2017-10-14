@@ -49,6 +49,7 @@ MCOSMTPSendOperation *sendOperation = [smtpSession sendOperationWithData:rfc822D
 
 So as you can see, we compose the message, then put our callback code inside of the `start` block.
 
+## Adding an attachment ##
 What remains missing in the above example so far is how to add attachments to the email.
 
 Assuming we have a simple text to add which is stored in textAttachment it can be as simple as:
