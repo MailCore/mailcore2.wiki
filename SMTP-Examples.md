@@ -48,3 +48,32 @@ MCOSMTPSendOperation *sendOperation = [smtpSession sendOperationWithData:rfc822D
 ```
 
 So as you can see, we compose the message, then put our callback code inside of the `start` block.
+
+What remains missing in the above example so far is how to add attachments to the email.
+
+Assuming we have a simple text to add which is stored in textAttachment it can be as simple as:
+
+```objc
+textAttachment = @"Some text which should get sent as attachment";
+MCOAttachment *attachment = [MCOAttachment attachmentWithText:textAttachment];
+[builder addAttachment:attachment];
+```
+First the attachment is created and then added.
+
+While for a simple text this is very straight forward, it gets slightly more complicated in case an image should get attached. In the next code snippet we assume that an image is already present as base64 encoded text which starts with 'data:image/jpeg;base64,...'.
+
+Now one can't simply add this as text it would just attach it as if it was just text. In order to attach this kind of image to the email it needs to get wrapped into a simple HTML element such as:
+
+```html
+<img src='data:image/jpeg;base64,...' />
+```
+
+This element can then be added easily using attachmentWithHTMLString like this:
+
+```objc
+imageAttachment = @"<img src='data:image/jpeg;base64,...' />";
+MCOAttachment *attachment = [MCOAttachment attachmentWithHTMLString:imageAttachment];
+[builder addAttachment:attachment];
+```
+
+Similar to sending an email to more than one recipients, the above code can also easily get enhanced to send more than one attachments.
