@@ -54,42 +54,42 @@ This example function also shows you how to combine search operators.
 func searchMessages(session: MCOIMAPSession, in: MCOIMAPFolder, since: Date, unreadOnly: Bool) {
   var search = MCOIMAPSearchExpression.search(sinceReceivedDate: since)
     
-    if unreadOnly {
-      search = MCOIMAPSearchExpression.searchAnd(search, other: MCOIMAPSearchExpression.searchUnread())
-    }
+  if unreadOnly {
+    search = MCOIMAPSearchExpression.searchAnd(search, other: MCOIMAPSearchExpression.searchUnread())
+  }
 
-    if let op = session.searchExpressionOperation(withFolder: `in`.path, expression: search) {
-      op.start { error, messageIds in
-        if let err = error {
-          print("Error searching IMAP: \(err)")
-          return
-        }
-        
-        if let messageIds = messageIds {
-          // now have a set of UIDs, we can fetch more using a fetch operation
-          if let messageOp = self.session?.fetchMessagesOperation(withFolder: `in`.path, requestKind: [ .flags, .fullHeaders, .internalDate, .size, .structure], uids: messageIds) {
-            
-            // if you would like to fetch some non-standard headers
-            messageOp.extraHeaders = [ "Delivered-To" ]
+  if let op = session.searchExpressionOperation(withFolder: `in`.path, expression: search) {
+    op.start { error, messageIds in
+      if let err = error {
+        print("Error searching IMAP: \(err)")
+        return
+      }
+      
+      if let messageIds = messageIds {
+        // now have a set of UIDs, we can fetch more using a fetch operation
+        if let messageOp = self.session?.fetchMessagesOperation(withFolder: `in`.path, requestKind: [ .flags, .fullHeaders, .internalDate, .size, .structure], uids: messageIds) {
+          
+          // if you would like to fetch some non-standard headers
+          messageOp.extraHeaders = [ "Delivered-To" ]
 
-            messageOp.start { error, messages, _ in 
-              if let error = error {
-                print("Error fetching messages: \(error)")
-                return 
-              }
-
-              if let messages = messages {
-                print("Retrieved \(messages.count) message(s) from IMAP server")
-
-                // now do whatever you need to with your messages :)
-                print("Messages: \(messages.debugDescription)")
-
-              }
+          messageOp.start { error, messages, _ in 
+            if let error = error {
+              print("Error fetching messages: \(error)")
+              return 
             }
 
+            if let messages = messages {
+              print("Retrieved \(messages.count) message(s) from IMAP server")
+
+              // now do whatever you need to with your messages :)
+              print("Messages: \(messages.debugDescription)")
+
+            }
           }
+
         }
       }
     }
+  }
 }
 ```
