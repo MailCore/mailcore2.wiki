@@ -1,6 +1,7 @@
 - http://www.dispatchapp.net/
 - http://kryptomailapp.com
 - https://triage.cc
+- https://getmailspring.com/
 - http://www.tunabellysoftware.com/tgpro/
   - How exactly does this use MailCore 2? 🤔 
 
